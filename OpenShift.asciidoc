@@ -5,3 +5,21 @@ To login as administrator:
 ```
 $ oc login -u system:admin
 ```
+
+## Give run as root permission
+
+```
+oadm policy add-scc-to-user anyuid -z default
+```
+
+## Give Cluster Admin role to a user:
+
+```
+$ oadm policy add-cluster-role-to-user cluster-admin <user_name>
+```
+
+## Debug containers:
+
+```
+$ oc run rheltest --image=registry.access.redhat.com/rhel7/rhel-tools --restart=Never --attach -i --tty
+```
