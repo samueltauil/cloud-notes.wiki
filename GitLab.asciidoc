@@ -1,1 +1,3 @@
 ## GitLab
+
+Import the GitLab template with this command:
