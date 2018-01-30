@@ -16,3 +16,13 @@ oc adm policy add-scc-to-user privileged system:serviceaccount:<your-namespace>:
 ----
 oc new-app --template=cloudforms
 ----
++
+. Enter the default credentials (Username: `admin` | Password: `smartvm`) for the initial login. 
+
+# Changing credentials
+
+. Click *Update Password* beneath the *Username* and *Password* text fields.
+. Enter your current *Username* and *Password* in the text fields.
+. Input a new password in the *New Password* field.
+. Repeat your new password in the *Verify Password* field.
+. Click *Login*. 
