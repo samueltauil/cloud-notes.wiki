@@ -1,0 +1,18 @@
+## CloudForms on OCP
+. Import the Cloudforms template with this command:
++
+----
+oc create -f https://raw.githubusercontent.com/samueltauil/cloud-notes/master/cfme-template.yaml
+----
++
+. Add your default service account to the privileged security context.
++
+----
+oc adm policy add-scc-to-user privileged system:serviceaccount:<your-namespace>:default
+----
++
+. Use the template to deploy CloudForms
++
+----
+oc new-app --template=cloudforms
+----
