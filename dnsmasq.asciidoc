@@ -34,4 +34,9 @@ systemctl restart dnsmasq
 ----
 
 .Update the client `/etc/resolv.conf` to add the ip address of your dnsmasq box
+.Test it on client by doing direct and reverse resolution:
 
+----
+nslookup master.thecloudlab.com
+nslookup 1.0.168.192.in-addr.arpa
+----
